@@ -1,0 +1,7 @@
+stackHandler.handler.Main -> stackHandler.handler.Main:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> main
+stackHandler.handler.SymbolValidator -> stackHandler.handler.a:
+    void <init>() -> <init>
+    boolean validate(java.lang.String) -> a
+    boolean isMatchingPair(char,char) -> a

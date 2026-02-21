@@ -1,0 +1,37 @@
+umg.edu.gt.data_structure.stack.CustomStack -> umg.edu.gt.data_structure.stack.CustomStack:
+    umg.edu.gt.data_structure.stack.Node top -> top
+    int size -> size
+    void <init>() -> <init>
+    void push(java.lang.Object) -> push
+    java.lang.Object pop() -> pop
+    boolean isEmpty() -> isEmpty
+    int getSize() -> getSize
+    umg.edu.gt.data_structure.stack.Node getNodeInit() -> getNodeInit
+umg.edu.gt.data_structure.stack.Main -> umg.edu.gt.data_structure.stack.Main:
+    void <init>() -> <init>
+    void main(java.lang.String[]) -> main
+umg.edu.gt.data_structure.stack.Node -> umg.edu.gt.data_structure.stack.Node:
+    java.lang.Object data -> data
+    umg.edu.gt.data_structure.stack.Node next -> next
+    void <init>(java.lang.Object) -> <init>
+    java.lang.Object getData() -> getData
+    umg.edu.gt.data_structure.stack.Node getNext() -> getNext
+    void setNext(umg.edu.gt.data_structure.stack.Node) -> setNext
+umg.edu.gt.data_structure.stack.impl.SymbolValidator -> umg.edu.gt.data_structure.stack.impl.SymbolValidator:
+    void <init>() -> <init>
+    boolean isBalanced(java.lang.String) -> isBalanced
+    boolean isPair(char,char) -> isPair
+umg.edu.gt.data_structure.stack.manual.Node -> umg.edu.gt.data_structure.stack.manual.Node:
+    char value -> value
+    umg.edu.gt.data_structure.stack.manual.Node next -> next
+    int count -> count
+    void <init>(char,umg.edu.gt.data_structure.stack.manual.Node,int) -> <init>
+umg.edu.gt.data_structure.stack.manual.StackLinked -> umg.edu.gt.data_structure.stack.manual.StackLinked:
+    umg.edu.gt.data_structure.stack.manual.Node top -> top
+    void <init>() -> <init>
+    boolean isEmpty() -> isEmpty
+    void initStack(char) -> initStack
+    void push(char) -> push
+    int size() -> size
+    char pop() -> pop
+    char peek() -> peek
